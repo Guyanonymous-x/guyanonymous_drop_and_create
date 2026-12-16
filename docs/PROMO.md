@@ -24,6 +24,7 @@ Prompt builder for Guyanonymous' Wildcards 2027. Pick a subject, choose only wha
 - **Wildcard form.** Keep the Random parts as `__list__` names for Dynamic Prompts.
 - **Straight into Forge.** The extension sends prompts to txt2img, img2img, or the start or end of *Prompts from file or textbox*.
 - **Private.** It runs on your own computer, and your prompts stay there.
+- **Free for non-commercial use.** What you make with it is yours, even to sell.
 - **Easy to start.** One file to double-click. It gets Python and the lists by itself the first time.
 - **19+ content is off until you switch it on**, every time the app starts.
 
@@ -44,7 +45,7 @@ CreateSomething turns the 210,968 lists of Guyanonymous' Wildcards 2027 into men
 - Save prompt lists (one per line), make up to 500 variations, or combine prompts in UberPrompt.
 - The Forge extension sends prompts straight to txt2img, img2img or *Prompts from file or textbox*.
 
-It's free and runs on your own computer. Double-click one file (Windows, macOS or Linux) and the first start fetches Python and the lists by itself.
+It's free for non-commercial use, and the prompts and images you make are yours, even to sell. It runs on your own computer. Double-click one file (Windows, macOS or Linux) and the first start fetches Python and the lists by itself.
 
 - Standalone app: https://github.com/Guyanonymous-x/guyanonymous_drop_and_create
 - Forge Neo / Forge / reForge / A1111 extension: https://github.com/Guyanonymous-x/guyanonymous_drop_and_create_sdwebui_extension
@@ -56,7 +57,7 @@ It's free and runs on your own computer. Double-click one file (Windows, macOS o
 
 ## Short post (Discord, Civitai, X / Bluesky)
 
-CreateSomething v3.1 is out 🎲 A free prompt builder for Guyanonymous' Wildcards 2027: pick a subject, fix what you care about, roll the rest. Saves prompt lists, makes variations, and sends to Forge. Standalone (Windows/macOS/Linux, one-click start) or as a Forge Neo extension.
+CreateSomething v3.1 is out 🎲 A prompt builder for Guyanonymous' Wildcards 2027, free for non-commercial use: pick a subject, fix what you care about, roll the rest. Saves prompt lists, makes variations, and sends to Forge. Standalone (Windows/macOS/Linux, one-click start) or as a Forge Neo extension.
 https://github.com/Guyanonymous-x/guyanonymous_drop_and_create
 
 ## Release announcement (for each new version)

@@ -69,3 +69,9 @@ Every download is checked against its known checksum. If the internet drops part
 - **I'm 19+** (top right, every page): shows adult, nudity, graphic medical and 18+ faith content while it's on. It is always off when the app starts.
 
 Shortcuts: Ctrl+Enter roll again · Ctrl+Shift+C copy · Ctrl+Z / Ctrl+Y undo / redo · / search.
+
+## License
+
+Free for non-commercial use, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). The prompts and images you create with it are yours, including for commercial use such as selling your images. For any other commercial use of the software, open an issue to ask for permission.
+
+Guyanonymous' Wildcards 2027 is Guy's work and isn't covered by this license; it is downloaded from his own releases page.
