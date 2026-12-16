@@ -28,6 +28,9 @@ def main():
     for f in ("build_index.py", "get_lists.py"):
         shutil.copy2(os.path.join(APP, "tools", f), os.path.join(ext, "tools", f))
         print("copied tools/" + f)
+    os.makedirs(os.path.join(ext, "docs"), exist_ok=True)
+    shutil.copy2(os.path.join(APP, "docs", "USER_GUIDE.md"), os.path.join(ext, "docs", "USER_GUIDE.md"))
+    print("copied docs/USER_GUIDE.md")
 
 
 if __name__ == "__main__":

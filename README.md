@@ -6,6 +6,8 @@ The app only reads the lists. It never changes them and adds no sentences of its
 
 **Version:** CreateSomething's version is the Wildcards 2027 release it is made for. This is **v3.1**, for Wildcards 2027 v3.1. When a new release comes out, the app moves to that number (`APP_VERSION` in `server\cs_core.py`, and `wildcardsRelease` in `createsomething.config.json`).
 
+**Guides:** [Install, step by step](docs/INSTALL.md) · [Using CreateSomething](docs/USER_GUIDE.md)
+
 ## Install
 
 You need nothing installed beforehand. The start file gets whatever is missing the first time you run it.
