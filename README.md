@@ -18,7 +18,7 @@ You need nothing installed beforehand. The start file gets whatever is missing t
   ```
   git clone https://github.com/Guyanonymous-x/guyanonymous_drop_and_create.git
   ```
-- **Without git:** on https://github.com/Guyanonymous-x/guyanonymous_drop_and_create click **Code ▸ Download ZIP**, then unzip it anywhere you like.
+- **Without git:** download `CreateSomething_v3.1.zip` from https://github.com/Guyanonymous-x/guyanonymous_drop_and_create/releases/latest, then unzip it anywhere you like.
 
 **2. Start it:**
 
