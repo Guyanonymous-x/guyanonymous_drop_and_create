@@ -1,4 +1,4 @@
-# CreateSomething: promo texts
+# Guyanonymous' Drop and Create: promo texts
 
 Drafts to copy and paste. Each is plain text and works as it is.
 
@@ -6,7 +6,7 @@ Drafts to copy and paste. Each is plain text and works as it is.
 
 ## Tagline (one line)
 
-**CreateSomething: build image prompts from 210,968 wildcard lists by choosing, not typing.**
+**Guyanonymous' Drop and Create: build image prompts from 210,968 wildcard lists by choosing, not typing.**
 
 ## Short description (GitHub "About", 350 characters max)
 
@@ -14,7 +14,7 @@ Prompt builder for Guyanonymous' Wildcards 2027. Pick a subject, choose only wha
 
 ## Feature overview (for a web page or README)
 
-**Pick it, don't type it.** CreateSomething turns the 210,968 lists of *Guyanonymous' Wildcards 2027* into menus. Choose a person, a vintage motorbike, a medieval kitchen or a desert storm, and get a finished, detailed prompt.
+**Pick it, don't type it.** Drop and Create turns the 210,968 lists of *Guyanonymous' Wildcards 2027* into menus. Choose a person, a vintage motorbike, a medieval kitchen or a desert storm, and get a finished, detailed prompt.
 
 - **Random where you want it, fixed where you need it.** Every part starts on Random, weighted the way the lists are. Fix the parts you care about and keep rolling the rest.
 - **As deep as you like.** Quick mode rolls everything. Detailed mode opens every choice inside a subject, down to hair texture, fabric or engine type.
@@ -32,11 +32,11 @@ Prompt builder for Guyanonymous' Wildcards 2027. Pick a subject, choose only wha
 
 ## Reddit post (r/StableDiffusion, r/comfyui-style communities)
 
-**Title:** I made CreateSomething: a prompt builder for Guyanonymous' Wildcards 2027, free for non-commercial use (standalone + Forge Neo extension)
+**Title:** I made Guyanonymous' Drop and Create: a prompt builder for Guyanonymous' Wildcards 2027, free for non-commercial use (standalone + Forge Neo extension)
 
 **Body:**
 
-CreateSomething turns the 210,968 lists of Guyanonymous' Wildcards 2027 into menus, so you can build detailed prompts by choosing instead of typing.
+Drop and Create turns the 210,968 lists of Guyanonymous' Wildcards 2027 into menus, so you can build detailed prompts by choosing instead of typing.
 
 - Pick a subject (people, outfits, jobs, animals, creatures, vehicles, objects, rooms, landscapes, events…).
 - Everything starts on Random, weighted like the lists. Fix what you care about and keep rolling the rest.
@@ -57,11 +57,11 @@ It's free for non-commercial use, and the prompts and images you make are yours,
 
 ## Short post (Discord, Civitai, X / Bluesky)
 
-CreateSomething v3.1 is out 🎲 A prompt builder for Guyanonymous' Wildcards 2027, free for non-commercial use: pick a subject, fix what you care about, roll the rest. Saves prompt lists, makes variations, and sends to Forge. Standalone (Windows/macOS/Linux, one-click start) or as a Forge Neo extension.
+Guyanonymous' Drop and Create v3.1 is out 🎲 A prompt builder for Guyanonymous' Wildcards 2027, free for non-commercial use: pick a subject, fix what you care about, roll the rest. Saves prompt lists, makes variations, and sends to Forge. Standalone (Windows/macOS/Linux, one-click start) or as a Forge Neo extension.
 https://github.com/Guyanonymous-x/guyanonymous_drop_and_create
 
 ## Release announcement (for each new version)
 
-**CreateSomething vX.Y** is out, made for Guyanonymous' Wildcards 2027 vX.Y.
+**Guyanonymous' Drop and Create vX.Y** is out, made for Guyanonymous' Wildcards 2027 vX.Y.
 - What's new: …
 - Update: `git pull`, or Extensions ▸ Check for updates in Forge. Delete `wildcards` and `wildcards_index` so the new lists are downloaded.

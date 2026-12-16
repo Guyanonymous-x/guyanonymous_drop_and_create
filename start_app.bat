@@ -1,5 +1,5 @@
 @echo off
-rem CreateSomething for Windows: double-click to start. Close this window to stop it.
+rem Drop and Create for Windows: double-click to start. Close this window to stop it.
 rem First start only: if Python 3.9+ isn't installed, a private copy of Python is downloaded into
 rem runtime\ (nothing is installed on the computer), and Guy's lists are downloaded into wildcards\.
 setlocal
@@ -40,6 +40,6 @@ exit /b 0
 
 :failed
 echo.
-echo CreateSomething stopped. Read the message above, then press a key to close this window.
+echo Drop and Create stopped. Read the message above, then press a key to close this window.
 pause >nul
 exit /b 1

@@ -1,5 +1,5 @@
 #!/bin/sh
-# CreateSomething for Linux and macOS:  sh start_app.sh   (on a Mac you can double-click start_app.command)
+# Drop and Create for Linux and macOS:  sh start_app.sh   (on a Mac you can double-click start_app.command)
 # First start only: if Python 3.9+ isn't installed, a private copy of Python is downloaded into
 # runtime/ (nothing is installed on the computer), and Guy's lists are downloaded into wildcards/.
 # Press Ctrl+C or close the window to stop it.

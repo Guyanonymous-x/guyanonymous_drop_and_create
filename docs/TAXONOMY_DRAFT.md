@@ -1,4 +1,4 @@
-# CreateSomething: menu taxonomy, first draft (2026-12-14)
+# Drop and Create: menu taxonomy, first draft (2026-12-14)
 
 Built from a read-only survey of the Guyanonymous' Wildcards 2027 **v3.0** release (all 18 modules, 211,783 list files) and the Wildcards 2027 team's answers. Nothing in the release is changed; the app only reads `wildcards\`.
 

@@ -1,24 +1,24 @@
-# CreateSomething
+# Guyanonymous' Drop and Create
 
 Build image prompts from **Guyanonymous' Wildcards 2027** lists: people, animals, creatures, vehicles, objects, furniture, rooms, places, events, styles and more. Pick a subject, choose as much or as little as you like, and get a finished prompt.
 
 The app only reads the lists. It never changes them and adds no sentences of its own.
 
-**Version:** CreateSomething's version is the Wildcards 2027 release it is made for. This is **v3.1**, for Wildcards 2027 v3.1. When a new release comes out, the app moves to that number (`APP_VERSION` in `server\cs_core.py`, and `wildcardsRelease` in `createsomething.config.json`).
+**Version:** Drop and Create's version is the Wildcards 2027 release it is made for. This is **v3.1**, for Wildcards 2027 v3.1. When a new release comes out, the app moves to that number (`APP_VERSION` in `server\cs_core.py`, and `wildcardsRelease` in `drop_and_create.config.json`).
 
-**Guides:** [Install, step by step](docs/INSTALL.md) · [Using CreateSomething](docs/USER_GUIDE.md)
+**Guides:** [Install, step by step](docs/INSTALL.md) · [Using Drop and Create](docs/USER_GUIDE.md)
 
 ## Install
 
 You need nothing installed beforehand. The start file gets whatever is missing the first time you run it.
 
-**1. Get CreateSomething**, either way:
+**1. Get Drop and Create**, either way:
 
 - **With git:**
   ```
   git clone https://github.com/Guyanonymous-x/guyanonymous_drop_and_create.git
   ```
-- **Without git:** download `CreateSomething_v3.1.zip` from https://github.com/Guyanonymous-x/guyanonymous_drop_and_create/releases/latest, then unzip it anywhere you like.
+- **Without git:** download `Drop_and_Create_v3.1.zip` from https://github.com/Guyanonymous-x/guyanonymous_drop_and_create/releases/latest, then unzip it anywhere you like.
 
 **2. Start it:**
 
@@ -28,7 +28,7 @@ You need nothing installed beforehand. The start file gets whatever is missing t
 | macOS | Double-click `start_app.command`. If macOS says it can't be opened, right-click it, choose **Open**, then **Open** again (needed once, for files downloaded from the internet). |
 | Linux | In a terminal, in the folder: `sh start_app.sh` |
 
-CreateSomething opens in your browser at http://127.0.0.1:7869/. Only this computer can reach it. Close the window that opened to stop it.
+Drop and Create opens in your browser at http://127.0.0.1:7869/. Only this computer can reach it. Close the window that opened to stop it.
 
 **What the first start does** (later starts take a few seconds):
 
@@ -40,7 +40,7 @@ Every download is checked against its known checksum. If the internet drops part
 
 **Already have the lists?** Unzip the v3.1 module zips (not the ALLMODULES or CORE_Modules bundles) into `wildcards\` yourself, with Guy's `README_Guyanonymous_Wildcards_2027.txt` beside them, and nothing is downloaded.
 
-**Update:** with git, run `git pull` in the folder. Without git, download the ZIP again and copy your `saved_prompts\` folder across. When CreateSomething moves to a new Wildcards release, delete `wildcards\` and `wildcards_index\` and start it: the new lists are downloaded.
+**Update:** with git, run `git pull` in the folder. Without git, download the ZIP again and copy your `saved_prompts\` folder across. When Drop and Create moves to a new Wildcards release, delete `wildcards\` and `wildcards_index\` and start it: the new lists are downloaded.
 
 ## What's where
 

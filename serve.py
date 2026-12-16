@@ -1,4 +1,4 @@
-"""CreateSomething: run the app locally.
+"""Drop and Create: run the app locally.
 
     python serve.py            starts on http://127.0.0.1:7869 and opens your browser
     python serve.py --port 8000 --no-browser
@@ -19,7 +19,7 @@ WEB = os.path.join(ROOT, "web")
 
 
 def load_config():
-    p = os.path.join(ROOT, "createsomething.config.json")
+    p = os.path.join(ROOT, "drop_and_create.config.json")
     try:
         return json.load(open(p, encoding="utf-8-sig"))
     except Exception:
@@ -86,7 +86,7 @@ def main():
         try:
             get_lists.get_lists(wc)
         except RuntimeError as e:
-            sys.exit(f"{e}\nCheck your internet connection and start CreateSomething again.")
+            sys.exit(f"{e}\nCheck your internet connection and start Drop and Create again.")
     lib = Library(ROOT,
                   wildcards_dir=wc,
                   index_dir=os.path.join(ROOT, cfg.get("indexDir", "wildcards_index")),
@@ -97,7 +97,7 @@ def main():
     Handler.lib = lib
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
     url = f"http://127.0.0.1:{a.port}/"
-    print(f"CreateSomething is running at {url}  (close this window to stop it)", flush=True)
+    print(f"Drop and Create is running at {url}  (close this window to stop it)", flush=True)
     if not a.no_browser:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:

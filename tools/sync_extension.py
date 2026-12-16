@@ -1,4 +1,4 @@
-"""Copy the shared parts of CreateSomething into the Forge extension folder.
+"""Copy the shared parts of Drop and Create into the Forge extension folder.
 
     python tools/sync_extension.py [extension folder]
 
