@@ -10,7 +10,11 @@ import shutil
 import sys
 
 APP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_EXT = os.path.join(os.path.dirname(APP), "Guyanonyous_CreateSomething_sd_webui_forge_neo_extension")
+# The extension folder sits beside the app folder: <app folder>_sd_webui_forge_neo_extension
+# (Guyanonymous_DropAndCreate_sd_webui_forge_neo_extension; before 2026-12-16 Guyanonyous_CreateSomething_...).
+_CANDIDATES = [APP + "_sd_webui_forge_neo_extension",
+               os.path.join(os.path.dirname(APP), "Guyanonymous_DropAndCreate_sd_webui_forge_neo_extension")]
+DEFAULT_EXT = next((c for c in _CANDIDATES if os.path.isdir(c)), _CANDIDATES[0])
 SKIP = shutil.ignore_patterns("__pycache__", "*.pyc")
 
 
