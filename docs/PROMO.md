@@ -32,7 +32,7 @@ Prompt builder for Guyanonymous' Wildcards 2027. Pick a subject, choose only wha
 
 ## Reddit post (r/StableDiffusion, r/comfyui-style communities)
 
-**Title:** I made CreateSomething: a free prompt builder for Guyanonymous' Wildcards 2027 (standalone + Forge Neo extension)
+**Title:** I made CreateSomething: a prompt builder for Guyanonymous' Wildcards 2027, free for non-commercial use (standalone + Forge Neo extension)
 
 **Body:**
 
