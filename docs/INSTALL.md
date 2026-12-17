@@ -24,8 +24,8 @@ Choose one way.
 ### B. Without git
 
 1. Go to https://github.com/Guyanonymous-x/guyanonymous_drop_and_create/releases/latest.
-2. Under **Assets**, click **Drop_and_Create_v3.1.2.zip**.
-3. Unzip it wherever you like, for example in your Documents folder. It makes a folder called `Drop_and_Create_v3.1.2`.
+2. Under **Assets**, click **Drop_and_Create_v3.1.3.zip**.
+3. Unzip it wherever you like, for example in your Documents folder. It makes a folder called `Drop_and_Create_v3.1.3`.
    - **Windows:** right-click the zip ▸ **Extract All…**. Don't run the app from inside the zip.
 
 ## Step 2: Start it
@@ -54,7 +54,7 @@ Only your own computer can reach the app. It doesn't send your prompts anywhere.
 - **With git:** in the folder, run `git pull`, then start the app as usual.
 - **Without git:** download the new zip, unzip it, and copy your `saved_prompts` folder from the old folder into the new one. To skip downloading the lists again, also copy `wildcards` and `wildcards_index`, if the new version uses the same Wildcards release.
 
-Drop and Create's version number matches the Wildcards 2027 release it is made for; a third number (as in v3.1.2) is a change to the app (a fix or a new feature) that uses the same lists. When it moves to a new release, delete the `wildcards` and `wildcards_index` folders and start it: the new lists are downloaded.
+Drop and Create's version number matches the Wildcards 2027 release it is made for; a third number (as in v3.1.3) is a change to the app (a fix or a new feature) that uses the same lists. When it moves to a new release, delete the `wildcards` and `wildcards_index` folders and start it: the new lists are downloaded.
 
 ## Already have the lists?
 
