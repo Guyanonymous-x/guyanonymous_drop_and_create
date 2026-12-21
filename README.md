@@ -4,7 +4,7 @@ Build image prompts from **Guyanonymous' Wildcards 2027** lists: people, animals
 
 The app only reads the lists. It never changes them and adds no sentences of its own.
 
-**Version:** Drop and Create's version is the Wildcards 2027 release it is made for. This is **v3.1.3**, for Wildcards 2027 v3.1; a third number marks a change to the app itself (a fix or a new feature) that uses the same lists. When a new release comes out, the app moves to that number (`APP_VERSION` in `server\cs_core.py`, and `wildcardsRelease` in `drop_and_create.config.json`).
+**Version:** Drop and Create's version is the Wildcards 2027 release it is made for. This is **v3.1.4**, for Wildcards 2027 v3.1; a third number marks a change to the app itself (a fix or a new feature) that uses the same lists. When a new release comes out, the app moves to that number (`APP_VERSION` in `server\cs_core.py`, and `wildcardsRelease` in `drop_and_create.config.json`).
 
 **Guides:** [Install, step by step](docs/INSTALL.md) · [Using Drop and Create](docs/USER_GUIDE.md)
 
@@ -18,7 +18,7 @@ You need nothing installed beforehand. The start file gets whatever is missing t
   ```
   git clone https://github.com/Guyanonymous-x/guyanonymous_drop_and_create.git
   ```
-- **Without git:** download `Drop_and_Create_v3.1.3.zip` from https://github.com/Guyanonymous-x/guyanonymous_drop_and_create/releases/latest, then unzip it anywhere you like.
+- **Without git:** download `Drop_and_Create_v3.1.4.zip` from https://github.com/Guyanonymous-x/guyanonymous_drop_and_create/releases/latest, then unzip it anywhere you like.
 
 **2. Start it:**
 
