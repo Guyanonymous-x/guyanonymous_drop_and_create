@@ -92,9 +92,11 @@ def main():
                   index_dir=os.path.join(ROOT, cfg.get("indexDir", "wildcards_index")),
                   saved_dir=os.path.join(ROOT, cfg.get("savedDir", "saved_prompts")))
     if not lib.loaded:
-        print("Building the wildcards index (first run, about a minute)...", flush=True)
+        print("Building the wildcards index (first run, two or three minutes)...", flush=True)
         lib.rebuild()
     Handler.lib = lib
+    # The page asks for all its files at once; the standard queue of 5 turns some away on a busy computer.
+    ThreadingHTTPServer.request_queue_size = 128
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
     url = f"http://127.0.0.1:{a.port}/"
     print(f"Drop and Create is running at {url}  (close this window to stop it)", flush=True)

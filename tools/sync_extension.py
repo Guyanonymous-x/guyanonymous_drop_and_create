@@ -2,7 +2,7 @@
 
     python tools/sync_extension.py [extension folder]
 
-Copies web/, server/, data/, tools/build_index.py and tools/get_lists.py . Nothing else in the extension is touched
+Copies web/, server/, data/, tools/build_index.py, tools/get_lists.py, docs/USER_GUIDE.md and docs/WHATS_NEW_V6.md. Nothing else in the extension is touched
 (its wildcards, index, saved prompts, scripts/ and javascript/ stay as they are).
 """
 import os
@@ -33,8 +33,9 @@ def main():
         shutil.copy2(os.path.join(APP, "tools", f), os.path.join(ext, "tools", f))
         print("copied tools/" + f)
     os.makedirs(os.path.join(ext, "docs"), exist_ok=True)
-    shutil.copy2(os.path.join(APP, "docs", "USER_GUIDE.md"), os.path.join(ext, "docs", "USER_GUIDE.md"))
-    print("copied docs/USER_GUIDE.md")
+    for f in ("USER_GUIDE.md", "WHATS_NEW_V6.md"):
+        shutil.copy2(os.path.join(APP, "docs", f), os.path.join(ext, "docs", f))
+        print("copied docs/" + f)
 
 
 if __name__ == "__main__":
