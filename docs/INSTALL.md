@@ -24,8 +24,8 @@ Choose one way.
 ### B. Without git
 
 1. Go to https://github.com/Guyanonymous-x/guyanonymous_drop_and_create/releases/latest.
-2. Under **Assets**, click **Drop_and_Create_v6.0.zip**.
-3. Unzip it wherever you like, for example in your Documents folder. It makes a folder called `Drop_and_Create_v6.0`.
+2. Under **Assets**, click **Drop_and_Create_v6.0.1.zip**.
+3. Unzip it wherever you like, for example in your Documents folder. It makes a folder called `Drop_and_Create_v6.0.1`.
    - **Windows:** right-click the zip ▸ **Extract All…**. Don't run the app from inside the zip.
 
 ## Step 2: Start it
